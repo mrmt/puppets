@@ -3,6 +3,7 @@ overrides:
   astro-embed: ^0.13.1
   body-parser: ^2.4.0
   browserslist: ^4.28.7
+  domutils: ^4.1.0
   dompurify: ^3.4.17
   echarts: ^6.1.0
   esbuild: ^0.28.1
@@ -10,7 +11,7 @@ overrides:
   fast-uri: ^3.1.9
   '@hono/node-server': ^2.1.6
   '@modelcontextprotocol/sdk': ^1.32.2
-  hono: ^4.13.16
+  hono: ^4.13.26
   ip-address: ^10.7.4
   js-yaml: ^4.3.2
   kysely: ^0.29.2
